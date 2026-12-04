@@ -1,0 +1,93 @@
+{
+  "index": 3673.56,
+  "index_name": "上证指数",
+  "index_change": 0.26,
+  "sci50": 1408.81,
+  "sci50_name": "科创50",
+  "sci50_change": 1.85,
+  "turnover": 0,
+  "stocks": {
+    "sh688017": {
+      "name": "绿的谐波",
+      "current": 293.23,
+      "change_pct": 1.85,
+      "open": 288.0,
+      "high": 294.48,
+      "low": 288.0,
+      "volume": 1153654.0,
+      "amount": 33630.0
+    },
+    "sz300502": {
+      "name": "新易盛",
+      "current": 222.7,
+      "change_pct": 4.0,
+      "open": 218.45,
+      "high": 224.24,
+      "low": 218.45,
+      "volume": 212965.0,
+      "amount": 470862.0
+    },
+    "sh688981": {
+      "name": "中芯国际",
+      "current": 130.69,
+      "change_pct": 0.53,
+      "open": 132.5,
+      "high": 132.51,
+      "low": 129.51,
+      "volume": 5349641.0,
+      "amount": 70022.0
+    },
+    "sz002460": {
+      "name": "赣锋锂业",
+      "current": 34.67,
+      "change_pct": -0.94,
+      "open": 34.75,
+      "high": 34.85,
+      "low": 34.38,
+      "volume": 57664.0,
+      "amount": 19930.0
+    },
+    "sz000960": {
+      "name": "锡业股份",
+      "current": 22.06,
+      "change_pct": -1.12,
+      "open": 22.49,
+      "high": 22.49,
+      "low": 22.0,
+      "volume": 78700.0,
+      "amount": 17413.0
+    },
+    "sh601881": {
+      "name": "中国银河",
+      "current": 11.15,
+      "change_pct": 0.54,
+      "open": 11.16,
+      "high": 11.18,
+      "low": 11.12,
+      "volume": 32826.0,
+      "amount": 3661.0
+    },
+    "sh518880": {
+      "name": "黄金ETF华安",
+      "current": 7.605,
+      "change_pct": 1.41,
+      "open": 7.608,
+      "high": 7.627,
+      "low": 7.603,
+      "volume": 820442.0,
+      "amount": 62464.0
+    },
+    "sh588000": {
+      "name": "科创50ETF华夏",
+      "current": 1.49,
+      "change_pct": 2.12,
+      "open": 1.485,
+      "high": 1.49,
+      "low": 1.474,
+      "volume": 12450065.0,
+      "amount": 184555.0
+    }
+  },
+  "source": "tencent",
+  "timestamp": "2026-12-04T01:43:47.957348"
+}
