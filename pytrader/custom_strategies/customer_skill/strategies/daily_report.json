@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T19:13:04.103714",
+  "timestamp": "2026-12-11T00:29:41.240518",
   "market": {
     "index": 3652.71,
     "index_change": 0.0,
@@ -103,16 +103,16 @@
     }
   },
   "sentiment": {
-    "2026-12-08": {
-      "avg_sentiment": 0.0,
-      "articles": 0
-    },
     "2026-12-09": {
       "avg_sentiment": 0.0,
       "articles": 0
     },
     "2026-12-10": {
       "avg_sentiment": 0.0,
+      "articles": 0
+    },
+    "2026-12-11": {
+      "avg_sentiment": 0,
       "articles": 0
     }
   },
@@ -121,9 +121,9 @@
     "dedup_total": 0,
     "duplicates_removed": 0,
     "per_day": {
-      "2026-12-08": 0,
       "2026-12-09": 0,
-      "2026-12-10": 0
+      "2026-12-10": 0,
+      "2026-12-11": 0
     }
   },
   "phase": "震荡",
