@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T00:41:31.613839",
+  "timestamp": "2026-12-12T15:20:26.638830",
   "market": {
     "index": 3629.1,
     "index_change": 0.0,
@@ -112,7 +112,7 @@
       "articles": 0
     },
     "2026-12-12": {
-      "avg_sentiment": 0,
+      "avg_sentiment": 0.0,
       "articles": 0
     }
   },
