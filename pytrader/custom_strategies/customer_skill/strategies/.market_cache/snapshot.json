@@ -1,93 +1,93 @@
 {
-  "index": 3622.14,
+  "index": 3614.49,
   "index_name": "上证指数",
-  "index_change": -0.15,
-  "sci50": 1343.79,
+  "index_change": -0.21,
+  "sci50": 1340.8,
   "sci50_name": "科创50",
-  "sci50_change": -0.0,
+  "sci50_change": -0.22,
   "turnover": 0,
   "stocks": {
     "sh688017": {
       "name": "绿的谐波",
-      "current": 301.98,
-      "change_pct": 3.06,
-      "open": 293.08,
-      "high": 307.0,
-      "low": 292.0,
-      "volume": 9900005.0,
-      "amount": 297661.0
+      "current": 299.67,
+      "change_pct": -0.76,
+      "open": 302.1,
+      "high": 315.55,
+      "low": 298.14,
+      "volume": 9347413.0,
+      "amount": 286057.0
     },
     "sz300502": {
       "name": "新易盛",
-      "current": 199.15,
-      "change_pct": 5.37,
-      "open": 185.3,
-      "high": 203.99,
-      "low": 181.6,
-      "volume": 929949.0,
-      "amount": 1804704.0
+      "current": 202.31,
+      "change_pct": 1.59,
+      "open": 200.0,
+      "high": 207.3,
+      "low": 198.98,
+      "volume": 746223.0,
+      "amount": 1515543.0
     },
     "sh688981": {
       "name": "中芯国际",
-      "current": 119.72,
-      "change_pct": -1.19,
+      "current": 119.15,
+      "change_pct": -0.48,
       "open": 120.0,
-      "high": 122.58,
-      "low": 119.11,
-      "volume": 37037915.0,
-      "amount": 447815.0
+      "high": 120.5,
+      "low": 117.15,
+      "volume": 33123216.0,
+      "amount": 394447.0
     },
     "sz002460": {
       "name": "赣锋锂业",
-      "current": 34.28,
-      "change_pct": 1.84,
-      "open": 33.57,
-      "high": 34.6,
-      "low": 33.56,
-      "volume": 380672.0,
-      "amount": 130381.0
+      "current": 33.97,
+      "change_pct": -0.9,
+      "open": 34.48,
+      "high": 35.0,
+      "low": 33.9,
+      "volume": 272151.0,
+      "amount": 93326.0
     },
     "sz000960": {
       "name": "锡业股份",
-      "current": 21.37,
+      "current": 21.5,
       "change_pct": 0.61,
-      "open": 21.11,
+      "open": 21.51,
       "high": 21.77,
-      "low": 21.07,
-      "volume": 238028.0,
-      "amount": 51013.0
+      "low": 21.3,
+      "volume": 213644.0,
+      "amount": 46020.0
     },
     "sh601881": {
       "name": "中国银河",
-      "current": 10.95,
-      "change_pct": -0.64,
-      "open": 10.97,
-      "high": 11.01,
-      "low": 10.91,
-      "volume": 155712.0,
-      "amount": 17064.0
+      "current": 10.87,
+      "change_pct": -0.73,
+      "open": 10.94,
+      "high": 11.0,
+      "low": 10.83,
+      "volume": 147482.0,
+      "amount": 16074.0
     },
     "sh518880": {
       "name": "黄金ETF华安",
-      "current": 7.546,
-      "change_pct": -0.22,
-      "open": 7.551,
-      "high": 7.575,
-      "low": 7.53,
-      "volume": 4134290.0,
-      "amount": 312313.0
+      "current": 7.558,
+      "change_pct": 0.16,
+      "open": 7.526,
+      "high": 7.564,
+      "low": 7.52,
+      "volume": 3906576.0,
+      "amount": 294787.0
     },
     "sh588000": {
       "name": "科创50ETF华夏",
-      "current": 1.419,
-      "change_pct": -0.07,
-      "open": 1.41,
-      "high": 1.451,
-      "low": 1.4,
-      "volume": 58883312.0,
-      "amount": 838682.0
+      "current": 1.416,
+      "change_pct": -0.21,
+      "open": 1.426,
+      "high": 1.434,
+      "low": 1.41,
+      "volume": 47094725.0,
+      "amount": 670060.0
     }
   },
   "source": "tencent",
-  "timestamp": "2026-12-16T21:30:30.946921"
+  "timestamp": "2026-12-17T06:51:50.266816"
 }
