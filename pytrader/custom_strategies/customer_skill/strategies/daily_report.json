@@ -1,117 +1,117 @@
 {
-  "timestamp": "2026-12-16T21:30:40.510023",
+  "timestamp": "2026-12-17T06:52:00.351694",
   "market": {
-    "index": 3622.14,
+    "index": 3615.21,
     "index_change": 0.0,
-    "sci50": 1343.79,
+    "sci50": 1340.98,
     "sci50_change": 0.0,
     "turnover": 26644.0,
     "stocks": {
       "sh688017": {
         "name": "绿的谐波",
-        "current": 301.98,
-        "change_pct": 3.06,
-        "open": 293.08,
-        "high": 307.0,
-        "low": 292.0,
-        "volume": 9900005.0,
-        "amount": 297661.0
+        "current": 299.67,
+        "change_pct": -0.76,
+        "open": 302.1,
+        "high": 315.55,
+        "low": 298.14,
+        "volume": 9347413.0,
+        "amount": 286057.0
       },
       "sz300502": {
         "name": "新易盛",
-        "current": 199.15,
-        "change_pct": 5.37,
-        "open": 185.3,
-        "high": 203.99,
-        "low": 181.6,
-        "volume": 929949.0,
-        "amount": 1804704.0
+        "current": 202.31,
+        "change_pct": 1.59,
+        "open": 200.0,
+        "high": 207.3,
+        "low": 198.98,
+        "volume": 746223.0,
+        "amount": 1515543.0
       },
       "sh688981": {
         "name": "中芯国际",
-        "current": 119.72,
-        "change_pct": -1.19,
+        "current": 119.15,
+        "change_pct": -0.48,
         "open": 120.0,
-        "high": 122.58,
-        "low": 119.11,
-        "volume": 37037915.0,
-        "amount": 447815.0
+        "high": 120.5,
+        "low": 117.15,
+        "volume": 33123216.0,
+        "amount": 394447.0
       },
       "sz002460": {
         "name": "赣锋锂业",
-        "current": 34.28,
-        "change_pct": 1.84,
-        "open": 33.57,
-        "high": 34.6,
-        "low": 33.56,
-        "volume": 380672.0,
-        "amount": 130381.0
+        "current": 33.97,
+        "change_pct": -0.9,
+        "open": 34.48,
+        "high": 35.0,
+        "low": 33.9,
+        "volume": 272151.0,
+        "amount": 93326.0
       },
       "sz000960": {
         "name": "锡业股份",
-        "current": 21.37,
+        "current": 21.5,
         "change_pct": 0.61,
-        "open": 21.11,
+        "open": 21.51,
         "high": 21.77,
-        "low": 21.07,
-        "volume": 238028.0,
-        "amount": 51013.0
+        "low": 21.3,
+        "volume": 213644.0,
+        "amount": 46020.0
       },
       "sh601881": {
         "name": "中国银河",
-        "current": 10.95,
-        "change_pct": -0.64,
-        "open": 10.97,
-        "high": 11.01,
-        "low": 10.91,
-        "volume": 155712.0,
-        "amount": 17064.0
+        "current": 10.87,
+        "change_pct": -0.73,
+        "open": 10.94,
+        "high": 11.0,
+        "low": 10.83,
+        "volume": 147482.0,
+        "amount": 16074.0
       },
       "sh518880": {
         "name": "黄金ETF华安",
-        "current": 7.546,
-        "change_pct": -0.22,
-        "open": 7.551,
-        "high": 7.575,
-        "low": 7.53,
-        "volume": 4134290.0,
-        "amount": 312313.0
+        "current": 7.558,
+        "change_pct": 0.16,
+        "open": 7.526,
+        "high": 7.564,
+        "low": 7.52,
+        "volume": 3906576.0,
+        "amount": 294787.0
       },
       "sh588000": {
         "name": "科创50ETF华夏",
-        "current": 1.419,
-        "change_pct": -0.07,
-        "open": 1.41,
-        "high": 1.451,
-        "low": 1.4,
-        "volume": 58883312.0,
-        "amount": 838682.0
+        "current": 1.416,
+        "change_pct": -0.21,
+        "open": 1.426,
+        "high": 1.434,
+        "low": 1.41,
+        "volume": 47094725.0,
+        "amount": 670060.0
       }
     },
     "source": "tencent",
     "validation": {
       "validated": true,
       "web_source": "eastmoney",
-      "web_index": 3622.14,
+      "web_index": 3615.21,
       "web_index_change": 0.0,
-      "web_sci50": 1343.79,
+      "web_sci50": 1340.98,
       "web_turnover": 26644.0,
       "web_turnover_source": "default",
-      "index_diff_pct": 0.0,
+      "index_diff_pct": 0.02,
       "turnover_diff_pct": 0.0,
       "note": "已与东方财富公开行情交叉校验一致(成交额:默认真实值)"
     }
   },
   "sentiment": {
-    "2026-12-14": {
-      "avg_sentiment": 0.0,
-      "articles": 0
-    },
     "2026-12-15": {
       "avg_sentiment": 0.0,
       "articles": 0
     },
     "2026-12-16": {
+      "avg_sentiment": 0.0,
+      "articles": 0
+    },
+    "2026-12-17": {
       "avg_sentiment": 0.0,
       "articles": 0
     }
@@ -121,9 +121,9 @@
     "dedup_total": 0,
     "duplicates_removed": 0,
     "per_day": {
-      "2026-12-14": 0,
       "2026-12-15": 0,
-      "2026-12-16": 0
+      "2026-12-16": 0,
+      "2026-12-17": 0
     }
   },
   "phase": "震荡",
@@ -135,8 +135,8 @@
       "industry": "机器人",
       "position": "满仓",
       "news_hits": 0,
-      "price": 301.98,
-      "change_pct": 3.06
+      "price": 299.67,
+      "change_pct": -0.76
     },
     {
       "code": "sz300502",
@@ -144,8 +144,8 @@
       "industry": "光模块",
       "position": "减至60%",
       "news_hits": 0,
-      "price": 199.15,
-      "change_pct": 5.37
+      "price": 202.31,
+      "change_pct": 1.59
     },
     {
       "code": "sh688981",
@@ -153,8 +153,8 @@
       "industry": "半导体",
       "position": "减至60%",
       "news_hits": 0,
-      "price": 119.72,
-      "change_pct": -1.19
+      "price": 119.15,
+      "change_pct": -0.48
     },
     {
       "code": "sz002460",
@@ -162,8 +162,8 @@
       "industry": "锂矿",
       "position": "满仓",
       "news_hits": 0,
-      "price": 34.28,
-      "change_pct": 1.84
+      "price": 33.97,
+      "change_pct": -0.9
     },
     {
       "code": "sz000960",
@@ -171,7 +171,7 @@
       "industry": "锡",
       "position": "满仓",
       "news_hits": 0,
-      "price": 21.37,
+      "price": 21.5,
       "change_pct": 0.61
     },
     {
@@ -180,8 +180,8 @@
       "industry": "券商",
       "position": "维持70%",
       "news_hits": 0,
-      "price": 10.95,
-      "change_pct": -0.64
+      "price": 10.87,
+      "change_pct": -0.73
     },
     {
       "code": "sh518880",
@@ -189,8 +189,8 @@
       "industry": "黄金",
       "position": "维持15%",
       "news_hits": 0,
-      "price": 7.546,
-      "change_pct": -0.22
+      "price": 7.558,
+      "change_pct": 0.16
     },
     {
       "code": "sh588000",
@@ -198,8 +198,8 @@
       "industry": "科技",
       "position": "维持80%",
       "news_hits": 0,
-      "price": 1.419,
-      "change_pct": -0.07
+      "price": 1.416,
+      "change_pct": -0.21
     }
   ]
 }
